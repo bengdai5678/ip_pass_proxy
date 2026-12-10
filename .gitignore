@@ -1,0 +1,19 @@
+# Local files and platform metadata
+.DS_Store
+/.claude/launch.json
+/.workbuddy/
+/.workbuddy-ai/
+/.wbapp_*.genie
+/.ui-redesign-artifacts/
+/scripts/deploy_sandbox.py
+
+# Runtime databases and generated binaries
+*.db
+*.db-shm
+*.db-wal
+/unicorn
+/unicorn-server
+/unicorn-linux
+/unicorn-linux-*
+/deploy/unicorn
+/dist/
